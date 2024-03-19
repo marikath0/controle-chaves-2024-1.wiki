@@ -10,13 +10,11 @@ texto
 ## 2.1 Oportunidade de Negócios
 texto
 ## 2.2 Instrução do problema
-|O problema seria|PROBLEMA|
+|**O problema seria**|dificuldade de controlar a entrega/posse das chaves |
 |----------------|--------|
-|que afeta|AFETA|
-|---------|-----|
-|cujo impacto é|IMPACTO|
-|-------------|--------|
-e uma boa solução seria|SOLUÇÃO|
+|**que afeta**|alunos e servidores |
+|**cujo impacto é**|a limpeza dos laboratórios, aulas|
+|**e uma boa solução seria**|Uma aplicação web para o cadastro das entregas e posse das chaves|
 ## 2.3 Instrução de posição do produto
 texto
 # 3 Descrições da parte interessada e do usuário
