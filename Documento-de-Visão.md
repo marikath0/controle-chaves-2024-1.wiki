@@ -12,6 +12,11 @@ texto
 ## 2.2 Instrução do problema
 |O problema seria|PROBLEMA|
 |----------------|--------|
+|que afeta|AFETA|
+|---------|-----|
+|cujo impacto é|IMPACTO|
+|-------------|--------|
+e uma boa solução seria|SOLUÇÃO|
 ## 2.3 Instrução de posição do produto
 texto
 # 3 Descrições da parte interessada e do usuário
