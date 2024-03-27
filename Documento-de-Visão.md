@@ -3,9 +3,8 @@
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
 
 ## 1.2 Escopo
-texto do escopo
-## 1.3 Visão geral
-texto
+Desenvolver um sistema de software para controle de chaves que seja intuitivo e fácil de usar.
+Implementar funcionalidades para registrar entradas e saídas de chaves, incluindo informações de quem retirou e devolveu.
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
 texto
