@@ -9,4 +9,5 @@
 |US06|Como professor, gostaria de "pegar uma chave" e espero uma confirmação da operação.|
 |US07|Como aluno, gostaria de visualizar com quem está a chave.|
 |US08|Como aluno, gostaria de solicitar autorização e visualizar a confirmação.|
-|US09|Como vigilante, gostaria
+|US09|Como vigilante, gostaria de ter o acesso a chave.|
+|US10|Como vigilante, gostaria de visualizar com quem está a chave.|
