@@ -15,7 +15,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Caso de Uso|Descrição|
 |-----|------|
 |Cadastrar posse da chave|cadastra a entrega da chave para um usuário, informa a data e hora.|
-|Retirar posse da chave|cadastrar a devolução da chave para o usuário, informando data e hora.|
+|Retirar posse da chave|cadastrar a devolução da chave, informando data e hora.|
 |Manter chave|Permite cadastrar, atualizar, deletar e listar a posse da chave.|
 |Consultar posse da chave|Permite que os usuários visualizem com quem está a chave|
 |Solicitar autorização|Permite que o usuário solicite a posse.|
