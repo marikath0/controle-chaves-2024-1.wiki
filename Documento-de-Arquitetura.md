@@ -14,13 +14,12 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrições de Casos de Uso
 |Caso de Uso|Descrição|
 |-----|------|
-|Cadastrar posse da chave|O cadastramento da posse é feito pela autenticação do usuário será com as credenciais do Suap.|
-|Retirar posse da chave||
-|Manter chave||
+|Cadastrar posse da chave|cadastra a entrega da chave para um usuário, informa a data e hora.|
+|Retirar posse da chave|cadastrar a devolução da chave para o usuário, informando data e hora.|
+|Manter chave|Permite cadastrar, atualizar, deletar e listar a posse da chave.|
 |Consultar posse da chave|Permite que os usuários visualizem com quem está a chave|
-|Solicitar autorização||
-|Consultar posse da chave||
-|Autorizar posse da chave||
-
+|Solicitar autorização|Permite que o usuário solicite a posse.|
+|Autorizar posse da chave|liberar a posse para um usuário.|
+|Transferir posse das chaves|transferir a posse para outro usuário. |
 # 3. Visão Lógica
 ## 3.1 Classe
