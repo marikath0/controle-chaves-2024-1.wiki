@@ -23,3 +23,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Transferir posse das chaves|transferir a posse para outro usuário. |
 # 3. Visão Lógica
 ## 3.1 Classe
+![Diagrama de classe drawio](https://github.com/user-attachments/assets/74943624-9afa-49c4-bfbc-5858a56cb5b9)
+## 3.2 Colaboração entre Classes
+* O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+### 3.2.1 Cartão CRC
+
+### 3.2.2 Lógica das Responsabilidades
+
+
