@@ -40,4 +40,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 - Verificar se o usuário tem autorização.
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível.
-
+**Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
+- Verificar se a chave existe.
+- Cadastrar a data devolução.
+- Mudar a Chave para disponivel.
