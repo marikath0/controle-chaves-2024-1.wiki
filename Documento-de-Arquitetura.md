@@ -30,5 +30,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![Captura de tela de 2024-08-20 16-08-06](https://github.com/user-attachments/assets/b6994571-a546-45d5-82fa-821cbcdf5edb)
 
 ### 3.2.2 Lógica das Responsabilidades
-
+**Classe**: Posse
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+- Verificar se o usuário(matricula) existe.
+- Criar objeto usuário.
+- Verificar se a chave(código) exite.
+- Criar objeto chave.
+- Verificar se a chave está disponível.
+- Verificar se o usuário tem autorização.
+- Add data de entrega da chave.
+- Mudar a Chave para indisponível.
 
