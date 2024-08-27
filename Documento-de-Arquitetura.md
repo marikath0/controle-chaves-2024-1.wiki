@@ -27,7 +27,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.2 Colaboração entre Classes
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ### 3.2.1 Cartão CRC
-![Captura de tela de 2024-08-20 16-08-06](https://github.com/user-attachments/assets/b6994571-a546-45d5-82fa-821cbcdf5edb)
+![Diagrama de classe drawio (1)](https://github.com/user-attachments/assets/ea2e58a4-f18e-4eb3-a470-a58e22e6de4c)
 
 ### 3.2.2 Lógica das Responsabilidades
 **Classe**: Posse
@@ -43,4 +43,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 **Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
 - Verificar se a chave existe.
 - Cadastrar a data devolução.
-- Mudar a Chave para disponivel.
+- Mudar a Chave para disponível.
