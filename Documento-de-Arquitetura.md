@@ -38,9 +38,26 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 - Criar objeto chave.
 - Verificar se a chave está disponível.
 - Verificar se o usuário tem autorização.
+- Validar usuário com senha.
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível.
+
 **Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
-- Verificar se a chave existe.
-- Cadastrar a data devolução.
+- Verificar se a chave(código) existe.
+- Add data de devolução da chave.
 - Mudar a Chave para disponível.
+
+**Responsabilidade**: pesquisar() - Pesquisar a posse da chave.
+
+- Se uma chave for informada, verificar se a chave(código) existe.
+- Exibir os dados do Usuário que está com a chave.
+- caso contrario, se um usuário for informado, verificar se esse usuário existe.
+- Exibir os dados da Chave que está de posse do usuário.
+
+**Responsabilidade**: emAberto() - Listar todas as chave não devolvidas.
+- 
+
+**Responsabilidade**: notificação() - Gerar notificação para todos os usuários que não devolveram as chaves.
+-
+
+**Responsabilidade**: transferir() - Transferir a posse de uma chave para outro usuário.
