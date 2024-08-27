@@ -55,9 +55,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 - Exibir os dados da Chave que está de posse do usuário.
 
 **Responsabilidade**: emAberto() - Listar todas as chave não devolvidas.
-- 
+- Filtrar as posses que não tem devolução registradas.
+- Retornar as posses que estão em aberto.
 
 **Responsabilidade**: notificação() - Gerar notificação para todos os usuários que não devolveram as chaves.
--
+- Verificar se a posse foi devolvida, se não, gerar notificação para entregar.
 
 **Responsabilidade**: transferir() - Transferir a posse de uma chave para outro usuário.
+- Verificar a posse de um usuário
