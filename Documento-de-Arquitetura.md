@@ -62,4 +62,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 - Verificar se a posse foi devolvida, se não, gerar notificação para entregar.
 
 **Responsabilidade**: transferir() - Transferir a posse de uma chave para outro usuário.
-- Verificar a posse de um usuário
+- Verificar a posse de um usuário.
+- Verificar o usuário que vai receber a posse.
+- Transferir a posse. 
